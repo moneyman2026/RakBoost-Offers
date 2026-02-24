@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-banner",
+      "description": "Clean, modern workspace with a laptop and gadgets, conveying a tech-focused theme.",
+      "imageUrl": "https://images.unsplash.com/photo-1641060272821-df59e2c0b5ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb2Rlcm4lMjB3b3Jrc3BhY2V8ZW58MHx8fHwxNzcxODQzMTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern workspace"
+    },
+    {
+      "id": "product-1",
+      "description": "A pair of modern wireless headphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1598331668826-20cecc596b86?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2lyZWxlc3MlMjBoZWFkcGhvbmVzfGVufDB8fHx8MTc3MTg5MzY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "product-2",
+      "description": "A sleek smartwatch displaying a colorful interface.",
+      "imageUrl": "https://images.unsplash.com/photo-1542541864-4abf21a55761?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzbWFydHdhdGNofGVufDB8fHx8MTc3MTg1MDYwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smartwatch"
+    },
+    {
+      "id": "product-3",
+      "description": "A powerful and portable bluetooth speaker.",
+      "imageUrl": "https://images.unsplash.com/photo-1588131153911-a4ea5189fe19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxibHVldG9vdGglMjBzcGVha2VyfGVufDB8fHx8MTc3MTg3NjMwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bluetooth speaker"
+    },
+    {
+      "id": "product-4",
+      "description": "A high-resolution drone flying in the sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1641661539600-26a008a20555?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcm9uZSUyMHNreXxlbnwwfHx8fDE3NzE4OTM2NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drone sky"
+    },
+    {
+      "id": "product-5",
+      "description": "A stylish and ergonomic mechanical keyboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1558050032-160f36233a07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWNoYW5pY2FsJTIwa2V5Ym9hcmR8ZW58MHx8fHwxNzcxODYwOTMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mechanical keyboard"
+    },
+    {
+      "id": "product-6",
+      "description": "A virtual reality headset.",
+      "imageUrl": "https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aXJ0dWFsJTIwcmVhbGl0eXxlbnwwfHx8fDE3NzE4OTE2MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "virtual reality"
+    },
+    {
+      "id": "product-7",
+      "description": "A modern DSLR camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1598469701566-59655353deb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxEU0xSJTIwY2FtZXJhfGVufDB8fHx8MTc3MTg5MzY3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "DSLR camera"
+    },
+    {
+      "id": "product-8",
+      "description": "A slim and powerful laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsYXB0b3B8ZW58MHx8fHwxNzcxODg3OTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laptop"
+    },
+    {
+      "id": "category-tech",
+      "description": "A collection of various tech gadgets.",
+      "imageUrl": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNoJTIwZ2FkZ2V0c3xlbnwwfHx8fDE3NzE4ODc4NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech gadgets"
+    },
+    {
+      "id": "category-fashion",
+      "description": "Stylish clothing and accessories.",
+      "imageUrl": "https://images.unsplash.com/photo-1612902457652-33aff0a641fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYXNoaW9uJTIwYWNjZXNzb3JpZXN8ZW58MHx8fHwxNzcxODc0NzA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion accessories"
+    },
+    {
+      "id": "category-home",
+      "description": "Modern and smart home devices.",
+      "imageUrl": "https://images.unsplash.com/photo-1703675858673-56aab77ccbec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydCUyMGhvbWV8ZW58MHx8fHwxNzcxNzk1ODgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart home"
+    },
+    {
+      "id": "category-health",
+      "description": "Health and wellness products.",
+      "imageUrl": "https://images.unsplash.com/photo-1554244933-d876deb6b2ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoZWFsdGglMjB3ZWxsbmVzc3xlbnwwfHx8fDE3NzE4ODYyOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health wellness"
+    }
+  ]
 }
