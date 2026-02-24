@@ -1,13 +1,5 @@
 import type { Product, Category, Video } from '@/lib/definitions';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-
-const getPlaceholderImage = (id: string) => {
-  const image = PlaceHolderImages.find(p => p.id === id);
-  if (!image) {
-    return { id: 'not-found', url: 'https://picsum.photos/seed/not-found/600/800', alt: 'Placeholder', aiHint: 'placeholder' };
-  }
-  return { id, url: image.imageUrl, alt: image.description, aiHint: image.imageHint };
-}
+import { getPlaceholderImage } from '@/lib/placeholder-images';
 
 export const products: Product[] = [
   {
